@@ -6,7 +6,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: Login](https://github.com/PureMVC/puremvc-cf-demo-login/wiki)
 
 ## Status
-Beta - [Version 3.1](https://github.com/PureMVC/puremvc-cf-standard-framework/blob/master/version.txt)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-cf-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [ColdFusion](http://en.wikipedia.org/wiki/ColdFusion)
